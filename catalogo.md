@@ -1,6 +1,6 @@
 # Catálogo
 
-19 itens. Conferidos em **2026-12-30**: existência, último envio, licença e o que a raiz do repositório mostra. **A descrição de cada item vem da fonte**, não do post que indicou. O critério de entrada está no [README](README.md).
+20 itens. Conferidos em **2026-12-30**: existência, último envio, licença e o que a raiz do repositório mostra. **A descrição de cada item vem da fonte**, não do post que indicou. O critério de entrada está no [README](README.md).
 
 Ordenado por gatilho, não por popularidade. A coluna Observado diz o que foi visto, não um veredito: quem decide se vale instalar é quem vai instalar.
 
@@ -23,6 +23,12 @@ Ordenado por gatilho, não por popularidade. A coluna Observado diz o que foi vi
 |---|---|---|---|---|
 | [`skill-creator`](https://github.com/anthropics/skills/tree/main/skills/skill-creator) | repetir um processo pela terceira vez e querer congelar em skill, com avaliação e teste | pacote oficial, sem `hooks/` | não declarada | 2026-12-22 |
 | [`obra/superpowers`](https://github.com/obra/superpowers) | querer TDD, plano, revisão de código e subagentes num pacote só | o autor chama de framework de skills e metodologia de desenvolvimento. **Tem `hooks/` na raiz** e manifesto para vários agentes além do Claude. Inclui o `systematic-debugging`, que circula solto: buscar pelo nome isolado leva a cópia, não à fonte | MIT | 2026-12-25 |
+
+## Delegar para agentes especializados
+
+| Item | Quando eu for usar | Observado | Licença | Último envio |
+|---|---|---|---|---|
+| [`msitarzewski/agency-agents`](https://github.com/msitarzewski/agency-agents) | precisar de um especialista para um pedaço do trabalho e não querer escrever o agente do zero | catálogo de **agentes**, não de skills, organizado em divisões: design, engenharia, marketing, produto, gestão de projeto, pesquisa, vendas, segurança e mais. Sem `hooks/`, sem MCP e sem `.claude-plugin`: instala manualmente ou por um aplicativo próprio do autor. Projeto com patrocínio aberto no GitHub | MIT | 2026-12-29 |
 
 ## Produzir vídeo
 

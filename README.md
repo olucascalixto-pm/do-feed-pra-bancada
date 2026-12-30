@@ -2,6 +2,8 @@
 
 Indicação de ferramenta de IA chega o tempo todo, por post e por conversa. Quase nenhuma vira uso. Este repositório é a peneira entre as duas coisas: o que chega no feed e o que de fato acaba na bancada.
 
+O catálogo também cresce pelo caminho inverso: quando um tipo de trabalho fica sem nenhuma ferramenta aqui, ela é **procurada na fonte** em vez de esperada no feed. O portão é o mesmo nos dois casos.
+
 **Última revisão: 2026-12-30.** Curadoria pontual, não lista viva. Cada item carrega a data em que foi conferido.
 
 ## O critério, que é o conteúdo deste repositório
