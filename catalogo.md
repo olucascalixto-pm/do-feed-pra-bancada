@@ -20,7 +20,7 @@ Ordenado por gatilho, não por popularidade. A coluna do meio diz **o que foi ob
 | Item | Quando eu for usar | Observado | Licença | Último envio |
 |---|---|---|---|---|
 | [`skill-creator`](https://github.com/anthropics/skills) | repetir um processo pela terceira vez e querer congelar em skill | pacote de skills, sem `hooks/` | não declarada | 2026-12-22 |
-| [`obra/superpowers`](https://github.com/obra/superpowers) | querer TDD, plano, revisão de código e subagentes num pacote só | **tem `hooks/` na raiz**, e manifesto para vários agentes além do Claude | MIT | 2026-12-25 |
+| [`obra/superpowers`](https://github.com/obra/superpowers) | querer TDD, plano, revisão de código e subagentes num pacote só | **tem `hooks/` na raiz**, e manifesto para vários agentes além do Claude. Inclui o `systematic-debugging`, que circula solto: buscar pelo nome isolado leva a cópia, não à fonte | MIT | 2026-12-25 |
 
 ## Produzir vídeo
 
@@ -43,25 +43,3 @@ Ordenado por gatilho, não por popularidade. A coluna do meio diz **o que foi ob
 | [`debpalash/VoiceStudio`](https://github.com/debpalash/VoiceStudio) | clonar ou gerar voz sem subir áudio para a nuvem | programa que roda na máquina. AGPL obriga publicar código de versão modificada servida na web | AGPL-3.0 | 2026-12-30 |
 | [`Anil-matcha/Open-Generative-AI`](https://github.com/Anil-matcha/Open-Generative-AI) | gerar imagem ou vídeo sem pagar por ferramenta fechada | programa que roda na máquina | MIT | 2026-12-29 |
 | [`OpenWhispr/openwhispr`](https://github.com/OpenWhispr/openwhispr) | ditar texto em qualquer aplicativo, inclusive sem internet | programa que roda na máquina | MIT | 2026-12-30 |
-
-## O que a conferência mudou
-
-Os números das capturas, feitas em 25 e 26 de novembro, estavam defasados em 34 dias. Amostra do que mudou até 2026-12-30:
-
-| Item | Na captura | Hoje | Vezes |
-|---|---|---|---|
-| `ghost-editor` | 75 | 1.738 | 23× |
-| `ffmpeg-skill` | 5.200 | 19.163 | 3,7× |
-| `motion-skills` | 1.100 | 3.909 | 3,6× |
-| `claude-shorts` | 350 | 1.038 | 3,0× |
-| `awesome-claude-video-skills` | 1.700 | 4.493 | 2,6× |
-
-Nenhum dos 20 havia desaparecido, e um só está parado. O que envelhece não é a existência, é o número. É por isso que número de estrelas não é coluna deste catálogo.
-
-## O que não entrou, e por quê
-
-| O que era | Por que ficou fora |
-|---|---|
-| Checklist de 20 itens de segurança antes de lançar aplicação | é checklist, não ferramenta. Não tem o que instalar |
-| Fluxo de edição de vídeo em 5 capturas (estrutura de pastas e prompts) | é receita de uso, não ferramenta |
-| `systematic-debugging` | existe, mas **está dentro** do `obra/superpowers`. Entraria duas vezes |
