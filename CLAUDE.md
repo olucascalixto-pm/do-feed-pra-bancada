@@ -26,6 +26,7 @@ O critério está no [README](README.md). O catálogo está em [catalogo.md](cat
 
 * **A descrição vem da fonte, nunca do post que indicou.** O post vende; o README descreve. Item sem descrição no GitHub: ler o README e escrever a partir dele.
 * **Observação, nunca veredito.** Nunca escrever "seguro", e nunca escrever "alto risco". Rótulo sem auditoria é opinião vestida de laudo, e isto aqui não é auditoria. Escrever o que foi visto e deixar a conclusão para quem lê.
+* **Observação curta: no máximo três ou quatro fatos**, e só os que mudam a decisão de instalar. Hook, servidor MCP, pedido de credencial, o que a instalação grava dentro do seu projeto, e há quanto tempo o repositório está parado. Versão mínima exigida, nome de plugin auxiliar e passo a passo de instalação ficam de fora: quem for instalar lê o README da fonte. Célula longa demais não é lida no celular, e esta tabela é lida no celular.
 * **Sem coluna de número de estrelas.** Número envelhece mais rápido que o resto e obriga manutenção que ninguém vai fazer.
 * **Ordenar por gatilho**, não por popularidade.
 * **Deduplicar antes de escrever.** O mesmo item circula em vários posts, e às vezes um item já está **dentro** de um pacote que já está no catálogo. Nesse caso ele vira observação na linha do pacote, não linha nova.
