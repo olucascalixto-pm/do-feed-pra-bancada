@@ -1,0 +1,15 @@
+# imagem nao entra: o que sobe e o extrato em texto
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# credenciais
+*.env
+.env*
+*.key
+
+# sistema
+Thumbs.db
+desktop.ini
+.DS_Store
