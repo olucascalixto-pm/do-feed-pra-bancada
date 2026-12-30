@@ -31,3 +31,9 @@ O que você instala pode ser diferente do que foi lido, porque repositório muda
 ## O catálogo
 
 Em [catalogo.md](catalogo.md).
+
+## Licença
+
+O conteúdo deste repositório, que é o critério, os gatilhos de uso e as observações, está sob [CC BY 4.0](LICENSE): pode copiar, adaptar e usar, inclusive comercialmente, citando a fonte.
+
+A licença cobre **o que está escrito aqui**, não as ferramentas catalogadas. Cada uma tem a licença dela, anotada na linha correspondente, e algumas não declaram nenhuma.
