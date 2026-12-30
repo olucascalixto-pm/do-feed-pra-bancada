@@ -1,6 +1,7 @@
 # Catálogo
 
-22 itens. Conferidos em **2026-12-30**: existência, último envio, licença e o que a raiz do repositório mostra. **A descrição de cada item vem da fonte**, não do post que indicou. O critério de entrada está no [README](README.md).
+23 itens. Conferidos em **2026-12-30**: existência, último envio, licença e o que a raiz do repositório mostra. **A descrição de cada item vem da fonte**, não do post que indicou. O critério de entrada está no [README](README.md).
+20 itens. Conferidos em **2026-12-30**: existência, último envio, licença e o que a raiz do repositório mostra. **A descrição de cada item vem da fonte**, não do post que indicou. O critério de entrada está no [README](README.md).
 
 Ordenado por gatilho, não por popularidade. A coluna Observado diz o que foi visto, não um veredito: quem decide se vale instalar é quem vai instalar.
 
@@ -25,6 +26,7 @@ Ordenado por gatilho, não por popularidade. A coluna Observado diz o que foi vi
 | [`skill-creator`](https://github.com/anthropics/skills/tree/main/skills/skill-creator) | repetir um processo pela terceira vez e querer congelar em skill, com avaliação e teste | pacote oficial, sem `hooks/` | não declarada | 2026-12-22 |
 | [`mattpocock/skills`](https://github.com/mattpocock/skills) | querer skills pequenas e combináveis em vez de um processo inteiro imposto por cima do seu | o autor descreve como as skills que ele usa todo dia para engenharia de verdade, feitas para serem adaptadas, e declara o que recusa fazer num `SCOPE.md` e num `.out-of-scope`. Tem `.claude-plugin`, sem `hooks/` e sem MCP | MIT | 2026-12-28 |
 | [`obra/superpowers`](https://github.com/obra/superpowers) | querer TDD, plano, revisão de código e subagentes num pacote só | o autor chama de framework de skills e metodologia de desenvolvimento. **Tem `hooks/` na raiz** e manifesto para vários agentes além do Claude. Inclui o `systematic-debugging`, que circula solto: buscar pelo nome isolado leva a cópia, não à fonte | MIT | 2026-12-25 |
+| [`ruvnet/ruflo`](https://github.com/ruvnet/ruflo) | dividir uma tarefa de código entre vários agentes e querer que a memória passe de uma sessão para outra | o autor chama de meta-harness de agentes para Claude Code e Codex. Marketplace com 49 plugins. O `ruflo-core` **sobe servidor MCP** e **tem `hooks/`**, que rodam em comando de terminal, edição de arquivo, compactação e fim de resposta. Sem instalação local, os dois recorrem a `npx` na versão `@latest`. O painel é outro plugin, `ruflo-console`. Plugins pedem Claude Code 2.1.287 ou mais novo. `npx ruflo init` é outro caminho e grava `.claude/`, `CLAUDE.md` e hooks no projeto | MIT | 2026-12-30 |
 
 ## Delegar para agentes especializados
 
