@@ -1,6 +1,6 @@
 # Catálogo
 
-20 itens. Conferidos em **2026-12-30**: existência, último envio, licença e o que a raiz do repositório mostra. **A descrição de cada item vem da fonte**, não do post que indicou. O critério de entrada está no [README](README.md).
+22 itens. Conferidos em **2026-12-30**: existência, último envio, licença e o que a raiz do repositório mostra. **A descrição de cada item vem da fonte**, não do post que indicou. O critério de entrada está no [README](README.md).
 
 Ordenado por gatilho, não por popularidade. A coluna Observado diz o que foi visto, não um veredito: quem decide se vale instalar é quem vai instalar.
 
@@ -14,6 +14,7 @@ Ordenado por gatilho, não por popularidade. A coluna Observado diz o que foi vi
 | [`web-artifacts-builder`](https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder) | precisar de página com várias telas e estado, que o artifact de um arquivo só não aguenta | pacote oficial, sem `hooks/` | não declarada | 2026-12-22 |
 | [`algorithmic-art`](https://github.com/anthropics/skills/tree/main/skills/algorithmic-art) | querer arte generativa com controles que dá para mexer e salvar versão | pacote oficial, sem `hooks/` | não declarada | 2026-12-22 |
 | [`CloudAI-X/threejs-skills`](https://github.com/CloudAI-X/threejs-skills) | fazer cena ou animação 3D na web e precisar que o código rode na versão do three.js que está instalada | mira three.js r188 e React Three Fiber 9.8. Existe porque o modelo aprendeu de versões misturadas, e traz lista de erro comum. Só arquivos de instrução | MIT | 2026-12-23 |
+| [`nextlevelbuilder/ui-ux-pro-max-skill`](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | precisar de decisão de interface fundamentada, e não de mais uma tela genérica | traz 194 regras de raciocínio de design e 80 estilos de interface pesquisáveis, com galeria e pré-visualização. Tem `.claude-plugin`, sem `hooks/` e sem MCP. README em 14 idiomas | MIT | 2026-12-29 |
 
 > O repositório oficial da Anthropic tem **19 skills**. As cinco acima e o `skill-creator` abaixo são as que foram indicadas; as outras 13 estão lá e não passaram por este critério.
 
@@ -22,6 +23,7 @@ Ordenado por gatilho, não por popularidade. A coluna Observado diz o que foi vi
 | Item | Quando eu for usar | Observado | Licença | Último envio |
 |---|---|---|---|---|
 | [`skill-creator`](https://github.com/anthropics/skills/tree/main/skills/skill-creator) | repetir um processo pela terceira vez e querer congelar em skill, com avaliação e teste | pacote oficial, sem `hooks/` | não declarada | 2026-12-22 |
+| [`mattpocock/skills`](https://github.com/mattpocock/skills) | querer skills pequenas e combináveis em vez de um processo inteiro imposto por cima do seu | o autor descreve como as skills que ele usa todo dia para engenharia de verdade, feitas para serem adaptadas, e declara o que recusa fazer num `SCOPE.md` e num `.out-of-scope`. Tem `.claude-plugin`, sem `hooks/` e sem MCP | MIT | 2026-12-28 |
 | [`obra/superpowers`](https://github.com/obra/superpowers) | querer TDD, plano, revisão de código e subagentes num pacote só | o autor chama de framework de skills e metodologia de desenvolvimento. **Tem `hooks/` na raiz** e manifesto para vários agentes além do Claude. Inclui o `systematic-debugging`, que circula solto: buscar pelo nome isolado leva a cópia, não à fonte | MIT | 2026-12-25 |
 
 ## Delegar para agentes especializados
