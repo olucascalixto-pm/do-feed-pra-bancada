@@ -1,6 +1,6 @@
 # Catálogo
 
-20 itens. Conferidos em **2026-12-30**: existência, último envio, licença e o que a raiz do repositório mostra. **A descrição de cada item vem da fonte**, não do post que indicou. O critério de entrada está no [README](README.md).
+19 itens. Conferidos em **2026-12-30**: existência, último envio, licença e o que a raiz do repositório mostra. **A descrição de cada item vem da fonte**, não do post que indicou. O critério de entrada está no [README](README.md).
 
 Ordenado por gatilho, não por popularidade. A coluna Observado diz o que foi visto, não um veredito: quem decide se vale instalar é quem vai instalar.
 
@@ -44,4 +44,3 @@ Ordenado por gatilho, não por popularidade. A coluna Observado diz o que foi vi
 |---|---|---|---|---|
 | [`debpalash/VoiceStudio`](https://github.com/debpalash/VoiceStudio) | clonar voz, dublar vídeo, transcrever ou narrar sem subir áudio para a nuvem | o autor posiciona como alternativa local ao ElevenLabs, em 646 idiomas. AGPL obriga publicar o código de versão modificada servida na web | AGPL-3.0 | 2026-12-30 |
 | [`OpenWhispr/openwhispr`](https://github.com/OpenWhispr/openwhispr) | ditar texto em qualquer aplicativo, inclusive sem internet | roda modelo local (Parakeet ou Whisper) e **também aceita modelo em nuvem com chave sua** | MIT | 2026-12-30 |
-| [`Anil-matcha/Open-Generative-AI`](https://github.com/Anil-matcha/Open-Generative-AI) | gerar imagem ou vídeo com modelo próprio, sem assinar ferramenta fechada | mais de mil modelos, roda na própria máquina. **O autor descreve o projeto como sem censura e sem filtro de conteúdo** | MIT | 2026-12-29 |
